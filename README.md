@@ -70,11 +70,6 @@ This team project was submitted to TEKNOFEST 2024 and underwent preliminary repo
 
 The technical features described here represent the proposed system design, rather than a verified completed product.
 
-## Project Documentation
-
-This repository presents the project concept, competition experience and assigned software responsibilities.
-
----
 
 <div align="center">
 
