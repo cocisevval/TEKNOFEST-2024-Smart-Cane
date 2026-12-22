@@ -34,9 +34,9 @@ The project focuses on navigation assistance, color-based route tracking and acc
 
 ## My Role
 
-I was assigned responsibility for the navigation application software within the project team.
+I was a member of the navigation application software team.
 
-My assigned area focused on the software component of the proposed accessible navigation system.
+My assigned responsibility focused on the software component of the proposed accessible navigation system.
 
 ## Project Objectives
 
@@ -66,9 +66,10 @@ My assigned area focused on the software component of the proposed accessible na
 
 ## Project Status
 
-This team project was submitted to TEKNOFEST 2024 and underwent preliminary report evaluation.
+This team project was submitted to TEKNOFEST 2024 and evaluated during the preliminary report assessment stage.
 
-The technical features described here represent the proposed system design, rather than a verified completed product.
+The technical features described in this repository represent a proposed system design rather than a completed or validated prototype.
+
 
 
 <div align="center">
