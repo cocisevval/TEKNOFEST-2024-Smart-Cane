@@ -72,7 +72,3 @@ The technical features described here represent the proposed system design, rath
 
 
 <div align="center">
-
-**Technology for Accessibility and Social Impact**
-
-</div>
